@@ -58,9 +58,9 @@
     "expo-module": "expo-module"
   },
   "dependencies": {
-    "@expo/config-plugins": "~55.0.6",
-    "expo-constants": "~55.0.7",
-    "expo-linking": "~55.0.7"
+    "@expo/config-plugins": "~56.0.8",
+    "expo-constants": "~56.0.16",
+    "expo-linking": "~56.0.13"
   },
   "resolutions": {
     "string-width": "^4",
@@ -68,9 +68,9 @@
     "wrap-ansi": "^7"
   },
   "peerDependencies": {
-    "expo": "^55",
-    "expo-constants": ">=55.0.7",
-    "expo-linking": ">=55.0.7",
+    "expo": "^56",
+    "expo-constants": ">=56.0.0",
+    "expo-linking": ">=56.0.0",
     "react": "*",
     "react-native": "*"
   },
@@ -80,8 +80,8 @@
     "@types/react-native": "^0.73.0",
     "dotenv-cli": "^7.4.2",
     "eslint": "^8.57.1",
-    "expo-module-scripts": "^55.0.2",
-    "expo-modules-core": "^55.0.11",
+    "expo-module-scripts": "^56.0.3",
+    "expo-modules-core": "^56.0.14",
     "prettier": "^3.2.5",
     "release-it": "^19.2.4"
   }
